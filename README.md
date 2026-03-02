@@ -50,7 +50,7 @@ Hirely/
 Create a `.env` file inside the `backend/` folder:
 
 ```env
-PORT=3000
+PORT=8000
 SECRET_KEY=your_jwt_secret
 MONGO_URI=mongodb://mongo:27017/hirelydb
 CLOUD_NAME=your_cloudinary_name
@@ -77,7 +77,7 @@ docker compose up --build
 ### 2️⃣ Access the app
 
 * Frontend: http://localhost:5173
-* Backend API: http://localhost:3000
+* Backend API: http://localhost:8000
 * MongoDB: mongodb://localhost:27017
 
 ---
@@ -160,7 +160,7 @@ MONGO_URI=mongodb://mongo:27017/hirelydb
 Ensure your API base URL points to:
 
 ```
-http://localhost:3000
+http://localhost:8000
 ```
 
 ---
